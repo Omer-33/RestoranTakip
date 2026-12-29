@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RestoranTakip.Core/RestoranTakip.Core.csproj" />
+  <Project Path="RestoranTakip/RestoranTakip.UI.csproj" />
+</Solution>
